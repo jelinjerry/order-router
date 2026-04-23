@@ -1,0 +1,53 @@
+# ── Build artifacts ───────────────────────────────────────────────────────────
+**/bin/
+**/obj/
+**/out/
+
+# ── Publish output ────────────────────────────────────────────────────────────
+**/publish/
+
+# ── .NET user-specific files ──────────────────────────────────────────────────
+*.user
+*.suo
+.vs/
+*.rsuser
+*.DotSettings.user
+
+# ── IDE / editor files ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Secrets & local config overrides ─────────────────────────────────────────
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/secrets.json
+**/*.pfx
+**/*.key
+**/.env
+**/.env.*
+
+# ── NuGet ─────────────────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ── Test results ──────────────────────────────────────────────────────────────
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# (Dockerfile and docker-compose.yml are committed; ignore local overrides)
+docker-compose.override.yml
+
+# ── OS noise ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini

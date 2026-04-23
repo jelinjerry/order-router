@@ -1,0 +1,35 @@
+# ── Build artifacts ───────────────────────────────────────────────────────────
+**/bin/
+**/obj/
+
+# ── IDE / editor files ────────────────────────────────────────────────────────
+**/.vscode/
+**/.idea/
+**/*.user
+**/*.suo
+
+# ── Git ───────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+.gitattributes
+
+# ── Docker files themselves ───────────────────────────────────────────────────
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# ── Docs & non-runtime files ──────────────────────────────────────────────────
+README.md
+"md files"/
+"data/Take Home Instructions.docx"
+"data/Take Home Instructions.pdf"
+data/sample_orders.json
+
+# ── Test projects (not needed in the image) ───────────────────────────────────
+tests/
+
+# ── Secrets / local overrides ─────────────────────────────────────────────────
+**/appsettings.Development.json
+**/secrets.json
+**/*.pfx
+**/*.key

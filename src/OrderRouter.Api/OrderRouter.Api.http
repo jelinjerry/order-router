@@ -1,0 +1,6 @@
+@RouteEngine_HostAddress = http://localhost:5125
+
+GET {{RouteEngine_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
